@@ -1,5 +1,5 @@
-# **REQUIREMENTS TO RUN THIS PROJECT:**
+# **INSTALLATION:**
 * Install Node.js
 * Run the following commands:
-   npm install grunt-cli - to install grunt command line interface
-   npm install - to install the dependencies specifies in package.json file
+   1. npm install grunt-cli - to install grunt command line interface
+1.    npm install - to install the dependencies specifies in package.json file
